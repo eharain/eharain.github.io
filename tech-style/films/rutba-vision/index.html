@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rutba Vision: distributed video surveillance, AI per camera, footage kept on site</title>
-<meta name="description" content="Rutba Vision is a distributed video surveillance and AI vision platform for camera networks that have outgrown a single recorder.">
+<title>Rutba Vision: video surveillance that keeps footage on site</title>
+<meta name="description" content="What runs today and what is new (December 2026). In use at a site since 29 October 2026: continuous recording in 10-second segments with SHA-256 fingerprints an">
 <link rel="canonical" href="https://eharain.github.io/tech-style/films/rutba-vision/">
-<meta property="og:title" content="Rutba Vision: distributed video surveillance, AI per camera, footage kept on site">
-<meta property="og:description" content="Rutba Vision is a distributed video surveillance and AI vision platform for camera networks that have outgrown a single recorder.">
+<meta property="og:title" content="Rutba Vision: video surveillance that keeps footage on site">
+<meta property="og:description" content="What runs today and what is new (December 2026). In use at a site since 29 October 2026: continuous recording in 10-second segments with SHA-256 fingerprints an">
 <meta property="og:image" content="https://eharain.github.io/assets/films/rutba-vision.jpg">
 <link rel="stylesheet" href="../../../assets/site.css">
 <script>
@@ -47,16 +47,16 @@ gtag('config', 'G-TMZD419D9P', { allow_google_signals: false, allow_ad_personali
 <main>
 <p class="crumbs"><a href="../../">Tech Style</a> · <a href="../../#techstyle-infrastructure">Infrastructure you run yourself</a></p>
 <section class="stage one">
-  <button class="poster" data-video="BgM3jx6Ma6k" aria-label="Play Rutba Vision: distributed video surveillance, AI per camera, footage kept on site">
+  <button class="poster" data-video="BgM3jx6Ma6k" aria-label="Play Rutba Vision: video surveillance that keeps footage on site">
     <img src="../../../assets/films/rutba-vision.jpg" alt="" width="1280" height="720">
     <span class="play" aria-hidden="true"></span>
   </button>
 </section>
 <article class="text">
-  <h1>Rutba Vision: distributed video surveillance, AI per camera, footage kept on site</h1>
+  <h1>Rutba Vision: video surveillance that keeps footage on site</h1>
   <p class="meta">Published 24 Oct 2026 · Introductions</p>
-  <p>Rutba Vision is a distributed video surveillance and AI vision platform for camera networks that have outgrown a single recorder.</p>
-  <p>Each site runs on its own nodes and keeps its own footage. A hub at HQ brings the sites together over uplinks the sites open, with a 30-day store-and-forward outbox, and fetches footage from a site only when someone opens it. Inside a site, the relay pulls each camera once, and the recorder writes self-contained segments hashed with SHA-256 without decoding them. AI is switched on per camera, with zones, masks, theft, loitering and idle-space rules, and search in plain language runs on site.</p>
+  <p>What runs today and what is new (December 2026). In use at a site since 29 October 2026: continuous recording in 10-second segments with SHA-256 fingerprints and no re-encoding, live view and playback in the browser, motion zones and masks, and object detection as a pilot. Built and in testing, not yet run at a customer site: rules for presence out of hours, loitering and idle time, plain-language search, clip export with a hash manifest, node failover, the multi-site hub with its 30-day outbox and footage on demand, and evidential holds. The film shows the design. Larger sites are a design target: a load test for them is written and not yet run. Every feature with its label: https://tech-style.co/product-rutba-vision</p>
+  <p>Rutba Vision is video surveillance and AI vision software that keeps each site's footage on that site. Today one machine runs everything at a site. The relay pulls each camera once, and the recorder writes self-contained segments hashed with SHA-256 without decoding them, so recording needs no GPU. The design spreads a site over several nodes and joins sites to a hub at HQ over uplinks the sites open themselves. That part is built and in testing.</p>
   <p>Talk to us about a deployment.</p>
   <p class="links"><a href="https://tech-style.co/product-rutba-vision">Product page</a><a href="https://youtu.be/BgM3jx6Ma6k">Watch on YouTube</a></p>
   <p class="tags"><span>Series:</span><a href="../../#techstyle-infrastructure">Infrastructure you run yourself</a></p>
