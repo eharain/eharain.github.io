@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tables in depth in Rutba Office Worksheets: styles, a calculated column, growing tables and slicers</title>
+<meta name="description" content="A plain list made into a table in Rutba Office Worksheets, and everything a table does for you. We take a week of sales lines from a small shop, turn them into ">
+<link rel="canonical" href="https://eharain.github.io/office/films/howto-ws-301/">
+<meta property="og:title" content="Tables in depth in Rutba Office Worksheets: styles, a calculated column, growing tables and slicers">
+<meta property="og:description" content="A plain list made into a table in Rutba Office Worksheets, and everything a table does for you. We take a week of sales lines from a small shop, turn them into ">
+<meta property="og:image" content="https://eharain.github.io/assets/films/howto-ws-301.jpg">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+window.hubGaId = 'G-TMZD419D9P';
+window.hubAsk = (function () {
+  var ask = ["Europe/Vienna","Europe/Brussels","Europe/Sofia","Europe/Zagreb","Asia/Nicosia","Europe/Nicosia","Europe/Prague","Europe/Copenhagen","Europe/Tallinn","Europe/Helsinki","Europe/Paris","Europe/Berlin","Europe/Busingen","Europe/Athens","Europe/Budapest","Europe/Dublin","Europe/Rome","Europe/Riga","Europe/Vilnius","Europe/Luxembourg","Europe/Malta","Europe/Amsterdam","Europe/Warsaw","Europe/Lisbon","Europe/Bucharest","Europe/Bratislava","Europe/Ljubljana","Europe/Madrid","Europe/Stockholm","Atlantic/Azores","Atlantic/Madeira","Atlantic/Canary","Indian/Reunion","Indian/Mayotte","America/Martinique","America/Guadeloupe","America/Cayenne","America/Miquelon","Atlantic/Reykjavik","Europe/Oslo","Arctic/Longyearbyen","Europe/Vaduz","Europe/Zurich","Europe/London","Europe/Gibraltar","Europe/Jersey","Europe/Guernsey","Europe/Isle_of_Man","Europe/Andorra","Europe/Monaco","Europe/San_Marino","Europe/Vatican","Atlantic/Faroe"], elsewhere = ["Europe/Moscow","Europe/Kaliningrad","Europe/Samara","Europe/Saratov","Europe/Astrakhan","Europe/Ulyanovsk","Europe/Kirov","Europe/Volgograd","Europe/Simferopol","Europe/Istanbul","Asia/Istanbul","Europe/Kyiv","Europe/Kiev","Europe/Uzhgorod","Europe/Zaporozhye","Europe/Minsk","Europe/Chisinau","Europe/Tiraspol","Europe/Belgrade","Europe/Sarajevo","Europe/Skopje","Europe/Tirane","Europe/Podgorica","Atlantic/Bermuda","Atlantic/Cape_Verde","Atlantic/South_Georgia","Atlantic/St_Helena","Atlantic/Stanley"], tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return true; }
+  if (!tz || ask.indexOf(tz) >= 0) return true;
+  if (elsewhere.indexOf(tz) >= 0) return false;
+  return tz.indexOf('Europe/') === 0 || tz.indexOf('Atlantic/') === 0;
+})();
+var hubChoice = null;
+try { hubChoice = localStorage.getItem('hub-analytics'); } catch (e) {}
+window.hubOff = hubChoice === 'no';
+if (window.hubOff) window['ga-disable-G-TMZD419D9P'] = true;
+gtag('consent', 'default', { analytics_storage: hubChoice === 'yes' || (!window.hubAsk && !window.hubOff) ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+gtag('set', 'ads_data_redaction', true);
+gtag('js', new Date());
+gtag('config', 'G-TMZD419D9P', { allow_google_signals: false, allow_ad_personalization_signals: false });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TMZD419D9P"></script>
+</head>
+<body data-root="../../../">
+<header class="top">
+  <div class="bar">
+    <a class="home" href="../../../">Films and updates</a>
+    <nav class="brands"><a href="../../../rutba/">Rutba</a><a href="../../../office/" aria-current="page">Rutba Office</a><a href="../../../tech-style/">Tech Style</a><a href="../../../trustlist/">TrustList</a></nav>
+    <div class="find" role="search">
+      <input type="search" placeholder="Search films and briefs" aria-label="Search films, series and briefs" autocomplete="off" data-find>
+      <ul class="found" data-found hidden></ul>
+    </div>
+  </div>
+  <p class="sites"><span>Our websites:</span><a href="https://rutba.io">rutba.io</a><a href="https://office.rutba.io">office.rutba.io</a><a href="https://tech-style.co">tech-style.co</a><a href="https://trustlist.uk">trustlist.uk</a></p>
+</header>
+<main>
+<p class="crumbs"><a href="../../">Rutba Office</a> · <a href="../../#office-worksheets">Worksheets</a></p>
+<section class="stage one">
+  <button class="poster" data-video="ImL9youX3jU" aria-label="Play Tables in depth in Rutba Office Worksheets: styles, a calculated column, growing tables and slicers">
+    <img src="../../../assets/films/howto-ws-301.jpg" alt="" width="1280" height="720">
+    <span class="play" aria-hidden="true"></span>
+  </button>
+</section>
+<article class="text">
+  <h1>Tables in depth in Rutba Office Worksheets: styles, a calculated column, growing tables and slicers</h1>
+  <p class="meta">Published 9 Dec 2026 · How-to guides</p>
+  <p>A plain list made into a table in Rutba Office Worksheets, and everything a table does for you. We take a week of sales lines from a small shop, turn them into a table with Format as Table, try its styles, and write a Total column with one formula that fills the whole column at once. Two totals sit above the table, one of them with SUBTOTAL so that it skips the rows that are hidden. A new line typed under the table joins it, and a slicer gives the table buttons that show one department at a time. The shop, its figures and the practice workbook are made up. Rutba Office is free for home and business, and no account is needed.</p>
+  <p>Worksheets is the free spreadsheet app in Rutba Office for Windows. It opens and saves Excel .xlsx files, so if you have used Microsoft Excel, Google Sheets or LibreOffice Calc, most of this will feel familiar. The full Worksheets course, film by film: https://office.rutba.io/apps/worksheets/films Download Rutba Office: https://office.rutba.io/download</p>
+  <p class="links"><a href="https://office.rutba.io/apps/worksheets/films">Product page</a><a href="https://youtu.be/ImL9youX3jU">Watch on YouTube</a></p>
+  <p class="tags"><span>Series:</span><a href="../../#office-worksheets">Worksheets</a></p>
+  <p class="tags"><span>Topics:</span><a href="../../?topic=worksheets#all">Worksheets</a><a href="../../?topic=excel#all">Excel</a><a href="../../?topic=microsoftexcel#all">Microsoft excel</a><a href="../../?topic=msexcel#all">MS excel</a><a href="../../?topic=freeexcelalternative#all">Free excel alternative</a><a href="../../?topic=googlesheets#all">Google sheets</a><a href="../../?topic=libreofficecalc#all">LibreOffice calc</a><a href="../../?topic=openofficecalc#all">OpenOffice calc</a><a href="../../?topic=wpsspreadsheet#all">WPS spreadsheet</a><a href="../../?topic=onlyoffice#all">ONLYOFFICE</a><a href="../../?topic=applenumbers#all">Apple numbers</a><a href="../../?topic=spreadsheet#all">Spreadsheet</a></p>
+</article>
+<section><h2>More in Worksheets</h2><ul class="rows"><li class="row" data-type="howtoguides" data-topics="worksheets excel microsoftexcel msexcel freeexcelalternative googlesheets libreofficecalc openofficecalc wpsspreadsheet onlyoffice applenumbers spreadsheet"><a href="../../../office/films/howto-ws-201/" data-video="ouraguQMYX8" data-id="howto-ws-201" data-title="Relative, absolute and mixed references in Rutba Office Worksheets, and F4" data-date="8 Dec 2026">
+  <span class="th"><img src="../../../assets/films/howto-ws-201.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Relative, absolute and mixed references in Rutba Office Worksheets, and F4</span><span class="d">8 Dec 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets excel microsoftexcel msexcel freeexcelalternative googlesheets libreofficecalc openofficecalc wpsspreadsheet onlyoffice applenumbers spreadsheet"><a href="../../../office/films/howto-ws-101/" data-video="hEjhdevq3l4" data-id="howto-ws-101" data-title="Your first workbook in Rutba Office Worksheets, from a blank sheet to a saved file" data-date="7 Dec 2026">
+  <span class="th"><img src="../../../assets/films/howto-ws-101.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Your first workbook in Rutba Office Worksheets, from a blank sheet to a saved file</span><span class="d">7 Dec 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-9/" data-video="GfXnWTdwEOg" data-id="howto-worksheets-9" data-title="Plan December in one workbook with what Rutba Office Worksheets 2.28 added" data-date="30 Nov 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-9.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Plan December in one workbook with what Rutba Office Worksheets 2.28 added</span><span class="d">30 Nov 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-8/" data-video="1OEGOI1-tBM" data-id="howto-worksheets-8" data-title="Open old Lotus and dBASE files in Rutba Office Worksheets and save them as .xlsx" data-date="10 Nov 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-8.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Open old Lotus and dBASE files in Rutba Office Worksheets and save them as .xlsx</span><span class="d">10 Nov 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-6/" data-video="ZBMYzdoHHDg" data-id="howto-worksheets-6" data-title="PivotTables in Rutba Office Worksheets: summarise a list in a few clicks" data-date="10 Nov 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-6.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">PivotTables in Rutba Office Worksheets</span><span class="r">Summarise a list in a few clicks</span><span class="d">10 Nov 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-5/" data-video="-9IsusFDcFI" data-id="howto-worksheets-5" data-title="Make a chart from a range in Rutba Office Worksheets" data-date="28 Oct 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-5.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Make a chart from a range in Rutba Office Worksheets</span><span class="d">28 Oct 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-4/" data-video="aSdRzAcddbo" data-id="howto-worksheets-4" data-title="Sort, filter and format as a table in Rutba Office Worksheets" data-date="28 Oct 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-4.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Sort, filter and format as a table in Rutba Office Worksheets</span><span class="d">28 Oct 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-2/" data-video="jVrQ9oVKZII" data-id="howto-worksheets-2" data-title="Format numbers, dates and conditional colours in Rutba Office Worksheets" data-date="28 Oct 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-2.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Format numbers, dates and conditional colours in Rutba Office Worksheets</span><span class="d">28 Oct 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-7/" data-video="1TJSrZzkBzI" data-id="howto-worksheets-7" data-title="Data from Picture in Rutba Office Worksheets: a printed table into cells" data-date="25 Oct 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-7.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Data from Picture in Rutba Office Worksheets</span><span class="r">A printed table into cells</span><span class="d">25 Oct 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-3/" data-video="aoCosIsQdkA" data-id="howto-worksheets-3" data-title="Formulas in Rutba Office Worksheets: SUM, AVERAGE, IF and lookups" data-date="25 Oct 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-3.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Formulas in Rutba Office Worksheets</span><span class="r">SUM, AVERAGE, IF and lookups</span><span class="d">25 Oct 2026</span></span>
+</a></li>
+<li class="row" data-type="howtoguides" data-topics="worksheets"><a href="../../../office/films/howto-worksheets-1/" data-video="5cKSVTBCYPg" data-id="howto-worksheets-1" data-title="Open an Excel workbook in Rutba Office Worksheets: formulas that recalculate" data-date="24 Oct 2026">
+  <span class="th"><img src="../../../assets/films/howto-worksheets-1.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Open an Excel workbook in Rutba Office Worksheets</span><span class="r">Formulas that recalculate</span><span class="d">24 Oct 2026</span></span>
+</a></li>
+<li class="row" data-type="introductions" data-topics="worksheets"><a href="../../../office/films/office-worksheets/" data-video="TsaF64x1a9M" data-id="office-worksheets" data-title="Rutba Office Worksheets: free spreadsheets that open your Excel files" data-date="21 Oct 2026">
+  <span class="th"><img src="../../../assets/films/office-worksheets.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Rutba Office Worksheets</span><span class="r">Free spreadsheets that open your Excel files</span><span class="d">21 Oct 2026</span></span>
+</a></li></ul></section>
+</main>
+<footer>
+  <p class="sites"><span>Our websites:</span><a href="https://rutba.io">rutba.io</a><a href="https://office.rutba.io">office.rutba.io</a><a href="https://tech-style.co">tech-style.co</a><a href="https://trustlist.uk">trustlist.uk</a></p>
+  <p>Films play from YouTube only when you press play. Google Analytics counts visits here, with no advertising data. In the UK, the EEA and Switzerland it sets no cookie unless you say yes, and until then it counts visits without one. Say no and nothing is sent. <button type="button" class="linkish" data-consent-open>Change your choice</button></p>
+</footer>
+<div class="consent" data-consent role="region" aria-label="Analytics choice" hidden>
+  <p>May we count your visit with a Google Analytics cookie? It shows us which films and pages people use. Until you answer, visits are counted without a cookie. Say no and nothing is sent. Nothing is used for advertising.</p>
+  <p class="choice"><button type="button" data-consent-yes>Yes</button><button type="button" data-consent-no>No</button></p>
+</div>
+<script src="../../../assets/site.js" defer></script>
+</body>
+</html>
