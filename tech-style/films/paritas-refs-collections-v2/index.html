@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oracle object types on Paritas: methods, MAP and ORDER, and type hierarchies</title>
-<meta name="description" content="Paritas is an Oracle-compatible database built on PostgreSQL. Oracle's object types run on Paritas with their methods. A type has a body, and its member, static">
-<link rel="canonical" href="https://eharain.github.io/tech-style/films/paritas-object-types-v2/">
-<meta property="og:title" content="Oracle object types on Paritas: methods, MAP and ORDER, and type hierarchies">
-<meta property="og:description" content="Paritas is an Oracle-compatible database built on PostgreSQL. Oracle's object types run on Paritas with their methods. A type has a body, and its member, static">
-<meta property="og:image" content="https://eharain.github.io/assets/films/paritas-object-types-v2.jpg">
+<title>Oracle REFs and collections on Paritas</title>
+<meta name="description" content="Paritas is an Oracle-compatible database built on PostgreSQL. This film shows some of the ways Oracle's REFs and collections run on it. A REF points from one ro">
+<link rel="canonical" href="https://eharain.github.io/tech-style/films/paritas-refs-collections-v2/">
+<meta property="og:title" content="Oracle REFs and collections on Paritas">
+<meta property="og:description" content="Paritas is an Oracle-compatible database built on PostgreSQL. This film shows some of the ways Oracle's REFs and collections run on it. A REF points from one ro">
+<meta property="og:image" content="https://eharain.github.io/assets/films/paritas-refs-collections-v2.jpg">
 <link rel="stylesheet" href="../../../assets/site.css">
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -47,21 +47,25 @@ gtag('config', 'G-TMZD419D9P', { allow_google_signals: false, allow_ad_personali
 <main>
 <p class="crumbs"><a href="../../">Tech Style</a> · <a href="../../#tech-style-other">Other films</a></p>
 <section class="stage one">
-  <button class="poster" data-video="qjiJMjfBBEo" aria-label="Play Oracle object types on Paritas: methods, MAP and ORDER, and type hierarchies">
-    <img src="../../../assets/films/paritas-object-types-v2.jpg" alt="" width="1280" height="720">
+  <button class="poster" data-video="8Q5GVdSUlOY" aria-label="Play Oracle REFs and collections on Paritas">
+    <img src="../../../assets/films/paritas-refs-collections-v2.jpg" alt="" width="1280" height="720">
     <span class="play" aria-hidden="true"></span>
   </button>
 </section>
 <article class="text">
-  <h1>Oracle object types on Paritas: methods, MAP and ORDER, and type hierarchies</h1>
-  <p class="meta">Published 19 Dec 2026 · Introductions</p>
-  <p>Paritas is an Oracle-compatible database built on PostgreSQL. Oracle's object types run on Paritas with their methods. A type has a body, and its member, static and constructor methods see SELF and run from SQL and from PL/SQL. Objects compare and sort by their MAP method, as on Oracle, and an ORDER method works too, so ORDER BY, GROUP BY, DISTINCT, MIN and MAX go by it. Types form hierarchies with UNDER and OVERRIDING. An object table of a supertype holds rows of its subtypes, and each row answers with its own type's method; TREAT and IS OF work too. Some things are still to come. CONNECT BY and FORALL are a syntax error today, and each has a way round. Autonomous transactions and some packages are planned for the first release. Paritas is not for sale yet, and we are aiming to release it next quarter. The full list: https://paritas.tech/compatibility/ To ask about your own code, write to hello@paritas.tech Oracle DatabaseMigration PLSQL Database SQL</p>
+  <h1>Oracle REFs and collections on Paritas</h1>
+  <p class="meta">Published 21 Dec 2026 · Introductions</p>
+  <p>Paritas is an Oracle-compatible database built on PostgreSQL. This film shows some of the ways Oracle's REFs and collections run on it. A REF points from one row to a row of an object table: REF(p) gives it, you read through it with a dot or with DEREF, and once the row it points at is deleted, the REF IS DANGLING. Dot notation reaches into object columns with an alias leading the path, as on Oracle, and without the alias it is an invalid identifier, as on Oracle. In a query, two nested tables are equal when they hold the same things, whatever the order, in =, IN and = ANY; two VARRAYs are refused, as Oracle refuses them. An INDEX BY table keeps only the keys you store: keys -5, 0 and 100 are three elements, and the key after 0 is 100. Some things are still to come. CONNECT BY and FORALL are a syntax error today. Write the first with WITH RECURSIVE. For the second, use a FOR loop and read each element into a variable first. Autonomous transactions and some packages are planned for the first release. Paritas is not for sale yet, and we are aiming to release it next quarter. The full list: https://paritas.tech/compatibility/ To ask about your own code, write to hello@paritas.tech Oracle DatabaseMigration PLSQL Database SQL</p>
   <p>Paritas on Tech Style: https://tech-style.co/product-paritas</p>
-  <p class="links"><a href="https://paritas.tech/compatibility/">Product page</a><a href="https://youtu.be/qjiJMjfBBEo">Watch on YouTube</a></p>
+  <p class="links"><a href="https://paritas.tech/compatibility/">Product page</a><a href="https://youtu.be/8Q5GVdSUlOY">Watch on YouTube</a></p>
   <p class="tags"><span>Series:</span><a href="../../#tech-style-other">Other films</a></p>
   <p class="tags"><span>Topics:</span><a href="../../?topic=paritas#all">Paritas</a><a href="../../?topic=oracle#all">Oracle</a><a href="../../?topic=postgresql#all">PostgreSQL</a><a href="../../?topic=oraclemigration#all">Oracle migration</a><a href="../../?topic=databasemigration#all">Database migration</a><a href="../../?topic=plsql#all">PLSQL</a><a href="../../?topic=oraclecompatibledatabase#all">Oracle compatible database</a></p>
 </article>
-<section><h2>More in Other films</h2><ul class="rows"><li class="row" data-type="introductions" data-topics="paritas oracle postgresql oraclemigration databasemigration plsql oraclecompatibledatabase pgrecon"><a href="../../../tech-style/films/paritas-packages/" data-video="Z7ASt8VEK4c" data-id="paritas-packages" data-title="Oracle packages and errors on Paritas, from our own runs" data-date="21 Dec 2026">
+<section><h2>More in Other films</h2><ul class="rows"><li class="row" data-type="introductions" data-topics="paritas oracle postgresql oraclemigration databasemigration plsql oraclecompatibledatabase"><a href="../../../tech-style/films/paritas-object-types-v3/" data-video="hzqdfezag_Q" data-id="paritas-object-types-v3" data-title="Oracle object types on Paritas: methods, MAP and ORDER, and type hierarchies" data-date="21 Dec 2026">
+  <span class="th"><img src="../../../assets/films/paritas-object-types-v3.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
+  <span class="t"><span class="n">Oracle object types on Paritas</span><span class="r">Methods, MAP and ORDER, and type hierarchies</span><span class="d">21 Dec 2026</span></span>
+</a></li>
+<li class="row" data-type="introductions" data-topics="paritas oracle postgresql oraclemigration databasemigration plsql oraclecompatibledatabase pgrecon"><a href="../../../tech-style/films/paritas-packages/" data-video="Z7ASt8VEK4c" data-id="paritas-packages" data-title="Oracle packages and errors on Paritas, from our own runs" data-date="21 Dec 2026">
   <span class="th"><img src="../../../assets/films/paritas-packages.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
   <span class="t"><span class="n">Oracle packages and errors on Paritas, from our own runs</span><span class="d">21 Dec 2026</span></span>
 </a></li>
@@ -92,10 +96,6 @@ gtag('config', 'G-TMZD419D9P', { allow_google_signals: false, allow_ad_personali
 <li class="row" data-type="introductions" data-topics="shorts paritas oracle postgresql plsql oraclemigration"><a href="../../../tech-style/films/paritas-refs-collections-clip-a/" data-video="Ze-Y0wERRa0" data-id="paritas-refs-collections-clip-a" data-title="REF and DEREF on Paritas" data-date="19 Dec 2026">
   <span class="th"><img src="../../../assets/films/paritas-refs-collections-clip-a.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
   <span class="t"><span class="n">REF and DEREF on Paritas</span><span class="d">19 Dec 2026</span></span>
-</a></li>
-<li class="row" data-type="introductions" data-topics="paritas oracle postgresql oraclemigration databasemigration plsql oraclecompatibledatabase"><a href="../../../tech-style/films/paritas-refs-collections/" data-video="c6kn_dwzJcI" data-id="paritas-refs-collections" data-title="Oracle REFs and collections on Paritas" data-date="19 Dec 2026">
-  <span class="th"><img src="../../../assets/films/paritas-refs-collections.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
-  <span class="t"><span class="n">Oracle REFs and collections on Paritas</span><span class="d">19 Dec 2026</span></span>
 </a></li>
 <li class="row" data-type="introductions" data-topics="softwaredevelopment softwareengineering uktech productdevelopment technology"><a href="../../../tech-style/films/techstyle-intro-2/" data-video="mBkKZvPOgkY" data-id="techstyle-intro-2" data-title="Tech Style: we build trusted technology that helps businesses grow" data-date="20 Nov 2026">
   <span class="th"><img src="../../../assets/films/techstyle-intro-2.jpg" alt="" loading="lazy" width="160" height="90"><span class="mini" aria-hidden="true"></span></span>
